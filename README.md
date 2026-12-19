@@ -37,10 +37,9 @@ Keep the launcher open while using the demo.
 
 ## Requirements and limitations
 
-Windows x64. The development build was tested on an 8 GB laptop using CPU inference; this is not a certified minimum specification. Optional GPU acceleration has not been independently qualified. The preview is unsigned and Windows may display SmartScreen warnings. Verify the download and its published SHA-256 checksum before running.
+Windows x64. The development build was tested on an 8 GB laptop using CPU inference; this is not a certified minimum specification. The preview is unsigned and Windows may display SmartScreen warnings. Verify the download and its published SHA-256 checksum before running.
 
-Use fictional or non-sensitive data only. Answers and citations may be incomplete or incorrect. Clean-machine installer testing, independent security assessment and public hosting are pending. No production security certification is claimed.
-
+Use fictional or non-sensitive data only. 
 ## Feedback
 
 Report reproducible bugs using [GitHub Issues](https://github.com/blaisehill94-pixel/RelaySupport/issues). Do not include confidential documents, credentials or personal information.
